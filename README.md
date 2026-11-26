@@ -178,3 +178,7 @@ not GUI or spectrogram screenshots: this is a headless library.
 [ANIMAL-SPOT](https://github.com/ChristianBergler/ANIMAL-SPOT) material and
 originated from [`alpaca-pipelines`](https://github.com/darizae/alpaca-pipelines).
 See [`NOTICE.md`](NOTICE.md) for upstream attribution and the scientific citation.
+
+## Agent-assisted setup
+
+[Open the agent setup page](https://darizae.github.io/bioacoustics-dl-toolbox/) or [copy the plain-text prompt](docs/agent-setup.txt) into your coding agent. Review its proposed changes and verification results.
