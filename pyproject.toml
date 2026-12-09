@@ -21,7 +21,7 @@ dependencies = [
 [project.optional-dependencies]
 rf = ["librosa>=0.10,<1"]
 summaries = ["tensorboardX>=2.6,<3"]
-visualization = ["matplotlib>=3.8,<4", "pillow>=10,<13", "torchvision>=0.15,<1"]
+visualization = ["matplotlib>=3.8,<4", "pillow>=13.0.0,<14", "torchvision>=0.15,<1"]
 test = ["pytest>=8.4,<10", "ruff>=0.14,<1"]
 
 [project.urls]
